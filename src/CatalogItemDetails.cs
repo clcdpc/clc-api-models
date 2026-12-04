@@ -34,5 +34,14 @@ namespace Clc.Api.Models
 
         public int LifetimeInHouseUseCount { get; set; }
         public int LifetimeCircCount { get; set; }
+
+        /// <summary>Consortium-wide renewals included in year-to-date circulation, or null if unavailable.</summary>
+        public long? YTDRenewalCount { get; set; }
+
+        /// <summary>Consortium-wide renewals included in previous-year circulation, or null if unavailable.</summary>
+        public long? PrevYearRenewalCount { get; set; }
+
+        /// <summary>Consortium-wide bibliographic renewals included in lifetime circulation, or null if unavailable.</summary>
+        public long? LifetimeRenewalCount { get; set; }
     }
 }

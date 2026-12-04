@@ -60,6 +60,9 @@ jobs:
           dotnet build "$PACKAGE_PROJECT" --configuration Release --no-restore
           -warnaserror -p:Version="$PACKAGE_VERSION"
 
+      - name: Test
+        run: dotnet test tests/Clc.Api.Models.Tests --configuration Release -p:Version="$PACKAGE_VERSION"
+
       - name: Pack
         run: >-
           dotnet pack "$PACKAGE_PROJECT" --configuration Release --no-build
